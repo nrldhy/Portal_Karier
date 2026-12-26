@@ -16,6 +16,7 @@
                                 <th scope="col" class="px-4 py-3 text-label-md text-light-on-surface-variant">Program Studi</th>
                                 <th scope="col" class="px-4 py-3 text-label-md text-light-on-surface-variant">Jenjang</th>
                                 <th scope="col" class="px-4 py-3 text-label-md text-light-on-surface-variant">Akreditasi</th>
+                                <th scope="col" class="px-4 py-3 text-label-md text-light-on-surface-variant">Alumni</th>
                                 <th scope="col" class="px-4 py-3 text-label-md text-light-on-surface-variant text-right">Aksi</th>
                             </tr>
                         </thead>
@@ -25,6 +26,7 @@
                                     <td class="px-4 py-3 text-body-md font-semibold text-light-on-surface">{{ $program->name }}</td>
                                     <td class="px-4 py-3 text-body-md text-light-on-surface-variant">{{ $program->degree }}</td>
                                     <td class="px-4 py-3 text-body-md text-light-on-surface-variant">{{ $program->accreditation ?: '—' }}</td>
+                                    <td class="px-4 py-3 text-body-md text-light-on-surface-variant tabular-nums">{{ $program->alumni_count }}</td>
                                     <td class="px-4 py-3 text-right whitespace-nowrap space-x-2">
                                         <a href="{{ route('admin.study-programs.index', ['edit' => $program->id]) }}" class="text-label-md text-light-primary hover:underline">Ubah</a>
                                         <x-admin.delete-button :action="route('admin.study-programs.destroy', $program)" :label="$program->name" />
@@ -32,7 +34,7 @@
                                 </tr>
                             @empty
                                 <tr>
-                                    <td colspan="4" class="px-4 py-6 text-body-md text-light-on-surface-variant text-center">Belum ada program studi.</td>
+                                    <td colspan="5" class="px-4 py-6 text-body-md text-light-on-surface-variant text-center">Belum ada program studi.</td>
                                 </tr>
                             @endforelse
                         </tbody>

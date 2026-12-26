@@ -2,8 +2,10 @@
 
 namespace Tests\Feature;
 
+use App\Models\Alumnus;
 use App\Models\JobVacancy;
 use App\Models\Setting;
+use App\Models\StudyProgram;
 use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\UploadedFile;
@@ -154,5 +156,44 @@ class AdminTest extends TestCase
             'body' => 'Konten berita uji.',
             'image' => $oversized,
         ])->assertSessionHasErrors('image');
+    }
+
+    public function test_study_program_with_alumni_cannot_be_deleted(): void
+    {
+        $user = User::factory()->create();
+
+        $programWithAlumni = StudyProgram::query()->create([
+            'name' => 'Teknik Sipil',
+            'degree' => 'S1',
+            'description' => 'Program studi dengan alumni.',
+        ]);
+
+        $alumnus = Alumnus::query()->create([
+            'name' => 'Alumni Terkait',
+            'study_program_id' => $programWithAlumni->id,
+            'graduation_year' => 2024,
+            'is_public' => true,
+        ]);
+
+        $this->actingAs($user)
+            ->delete('/admin/program-studi/'.$programWithAlumni->id)
+            ->assertRedirect('/admin/program-studi')
+            ->assertSessionHasErrors('study_program');
+
+        $this->assertDatabaseHas('study_programs', ['id' => $programWithAlumni->id]);
+        $this->assertDatabaseHas('alumni', ['id' => $alumnus->id]);
+
+        $emptyProgram = StudyProgram::query()->create([
+            'name' => 'Program Studi Kosong',
+            'degree' => 'S1',
+            'description' => 'Belum ada alumni.',
+        ]);
+
+        $this->actingAs($user)
+            ->delete('/admin/program-studi/'.$emptyProgram->id)
+            ->assertRedirect('/admin/program-studi')
+            ->assertSessionHas('status');
+
+        $this->assertDatabaseMissing('study_programs', ['id' => $emptyProgram->id]);
     }
 }

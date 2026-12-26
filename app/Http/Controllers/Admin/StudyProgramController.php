@@ -48,6 +48,14 @@ class StudyProgramController extends Controller
 
     public function destroy(StudyProgram $studyProgram): RedirectResponse
     {
+        if ($studyProgram->alumni()->exists()) {
+            return redirect()
+                ->route('admin.study-programs.index')
+                ->withErrors([
+                    'study_program' => "Program studi \"{$studyProgram->name}\" tidak dapat dihapus karena masih memiliki data alumni.",
+                ]);
+        }
+
         $studyProgram->delete();
 
         return redirect()
