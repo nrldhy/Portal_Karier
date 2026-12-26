@@ -17,7 +17,7 @@
             <a href="{{ route('home') }}" class="text-body-md text-light-primary-container hover:text-accent">Beranda</a>
             <a href="{{ route('jobs.index') }}" class="text-body-md text-light-primary-container hover:text-accent">Daftar Lowongan</a>
             <a href="{{ route('alumni.index') }}" class="text-body-md text-light-primary-container hover:text-accent">Direktori Alumni</a>
-            <a href="#admin" class="text-body-md text-light-primary-container hover:text-accent">Login Admin</a>
+            <a href="{{ route('login') }}" class="text-body-md text-light-primary-container hover:text-accent">Login Admin</a>
         </div>
 
         <div class="md:col-span-4 flex flex-col gap-gutter-xs">

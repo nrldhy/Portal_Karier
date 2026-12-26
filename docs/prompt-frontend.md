@@ -23,3 +23,14 @@ Tahap 3: buat halaman Direktori Alumni sesuai design/screens nomor 04 (desktop d
 - Buat tes bahwa alumni yang tidak publik tidak muncul.
 - Jangan buat admin dulu.
 Setelah selesai, jelaskan berkas yang dibuat dan cara mengujinya.
+
+Tahap 4: buat login dan halaman admin sesuai design/screens/desktop nomor 05 dan 06.
+- Login dan logout bawaan Laravel (tanpa registrasi), dengan pembatasan percobaan login.
+- Semua rute /admin hanya untuk yang sudah login.
+- CRUD lowongan, alumni, berita, pengumuman, program studi, dan fasilitas, serta ubah teks sambutan dan visi-misi.
+- Validasi dengan Form Request. Ada konfirmasi sebelum menghapus.
+- Unggahan gambar hanya jpg/png/webp maksimal 2 MB.
+- Buat seeder akun admin yang membaca ADMIN_EMAIL dan ADMIN_PASSWORD dari .env. Jangan tulis password di kode.
+- Admin juga harus rapi di lebar 360 px.
+- Buat tes bahwa tamu tidak bisa membuka /admin.
+Jelaskan cara menjalankan dan mengujinya.

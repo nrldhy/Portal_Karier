@@ -28,9 +28,9 @@
         </nav>
 
         <div class="flex items-center gap-gutter-sm shrink-0">
-            <a href="#admin" class="hidden md:inline-flex items-center gap-gutter-xs px-4 py-2 rounded-DEFAULT bg-accent text-on-accent font-label hover:opacity-90 transition-colors duration-state-change">
+            <a href="{{ auth()->check() ? route('admin.dashboard') : route('login') }}" class="hidden md:inline-flex items-center gap-gutter-xs px-4 py-2 rounded-DEFAULT bg-accent text-on-accent font-label hover:opacity-90 transition-colors duration-state-change">
                 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">admin_panel_settings</span>
-                <span class="text-label-lg">Masuk Admin</span>
+                <span class="text-label-lg">{{ auth()->check() ? 'Dashboard Admin' : 'Masuk Admin' }}</span>
             </a>
             <button
                 type="button"
@@ -68,9 +68,9 @@
             <a href="{{ route('alumni.index') }}" @click="open = false" @if(request()->routeIs('alumni.*')) aria-current="page" @endif class="px-3 py-2 rounded-DEFAULT text-label-lg {{ request()->routeIs('alumni.*') ? 'bg-light-on-primary/10 text-accent' : 'text-light-on-primary hover:bg-light-on-primary/10' }}">
                 Direktori Alumni
             </a>
-            <a href="#admin" @click="open = false" class="mt-2 inline-flex items-center justify-center gap-gutter-xs px-4 py-2.5 rounded-DEFAULT bg-accent text-on-accent text-label-lg">
+            <a href="{{ auth()->check() ? route('admin.dashboard') : route('login') }}" @click="open = false" class="mt-2 inline-flex items-center justify-center gap-gutter-xs px-4 py-2.5 rounded-DEFAULT bg-accent text-on-accent text-label-lg">
                 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">admin_panel_settings</span>
-                <span>Masuk Admin</span>
+                <span>{{ auth()->check() ? 'Dashboard Admin' : 'Masuk Admin' }}</span>
             </a>
         </nav>
     </div>
