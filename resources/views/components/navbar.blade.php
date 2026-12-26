@@ -16,10 +16,10 @@
         </a>
 
         <nav aria-label="Navigasi utama" class="hidden md:flex items-center gap-gutter-lg">
-            <a href="{{ route('home') }}" aria-current="page" class="text-label-lg text-accent border-b-2 border-accent py-1">
+            <a href="{{ route('home') }}" @if(request()->routeIs('home')) aria-current="page" @endif class="text-label-lg py-1 transition-colors duration-state-change {{ request()->routeIs('home') ? 'text-accent border-b-2 border-accent' : 'text-light-on-primary/90 hover:text-accent' }}">
                 Beranda
             </a>
-            <a href="#lowongan" class="text-label-lg text-light-on-primary/90 hover:text-accent transition-colors duration-state-change py-1">
+            <a href="{{ route('jobs.index') }}" @if(request()->routeIs('jobs.*')) aria-current="page" @endif class="text-label-lg py-1 transition-colors duration-state-change {{ request()->routeIs('jobs.*') ? 'text-accent border-b-2 border-accent' : 'text-light-on-primary/90 hover:text-accent' }}">
                 Lowongan
             </a>
             <a href="#alumni" class="text-label-lg text-light-on-primary/90 hover:text-accent transition-colors duration-state-change py-1">
@@ -59,10 +59,10 @@
         class="md:hidden bg-light-primary border-t border-light-on-primary/15 px-page-margin py-gutter-md"
     >
         <nav aria-label="Navigasi seluler" class="flex flex-col gap-gutter-sm">
-            <a href="{{ route('home') }}" @click="open = false" aria-current="page" class="px-3 py-2 rounded-DEFAULT bg-light-on-primary/10 text-accent text-label-lg">
+            <a href="{{ route('home') }}" @click="open = false" @if(request()->routeIs('home')) aria-current="page" @endif class="px-3 py-2 rounded-DEFAULT text-label-lg {{ request()->routeIs('home') ? 'bg-light-on-primary/10 text-accent' : 'text-light-on-primary hover:bg-light-on-primary/10' }}">
                 Beranda
             </a>
-            <a href="#lowongan" @click="open = false" class="px-3 py-2 rounded-DEFAULT text-light-on-primary hover:bg-light-on-primary/10 text-label-lg">
+            <a href="{{ route('jobs.index') }}" @click="open = false" @if(request()->routeIs('jobs.*')) aria-current="page" @endif class="px-3 py-2 rounded-DEFAULT text-label-lg {{ request()->routeIs('jobs.*') ? 'bg-light-on-primary/10 text-accent' : 'text-light-on-primary hover:bg-light-on-primary/10' }}">
                 Lowongan
             </a>
             <a href="#alumni" @click="open = false" class="px-3 py-2 rounded-DEFAULT text-light-on-primary hover:bg-light-on-primary/10 text-label-lg">

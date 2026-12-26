@@ -123,6 +123,33 @@ class PortalSeeder extends Seeder
                 'apply_url' => 'https://karier.contoh-nusantara.id/asisten-riset',
                 'deadline' => '2026-12-01',
             ],
+            [
+                'title' => 'Desainer Konten & Antarmuka',
+                'company' => 'Studio Kreasi Nusantara',
+                'location' => 'Yogyakarta · Jarak Jauh',
+                'type' => 'Paruh Waktu',
+                'description' => 'Merancang materi komunikasi visual kampanye edukasi serta prototipe komponen UI untuk klien UMKM digital.',
+                'apply_url' => 'https://karier.contoh-nusantara.id/desainer-konten',
+                'deadline' => '2027-02-05',
+            ],
+            [
+                'title' => 'Insinyur Kendali Mutu Produksi',
+                'company' => 'PT Manufaktur Presisi Nusantara',
+                'location' => 'Bekasi',
+                'type' => 'Kontrak',
+                'description' => 'Mengevaluasi standar kualitas lini perakitan, menganalisis cacat komponen, dan menyusun perbaikan proses kerja.',
+                'apply_url' => 'https://karier.contoh-nusantara.id/kendali-mutu',
+                'deadline' => '2026-12-20',
+            ],
+            [
+                'title' => 'Magang Analis Keamanan Siber',
+                'company' => 'PT Siber Aman Indonesia',
+                'location' => 'Jakarta Selatan',
+                'type' => 'Magang',
+                'description' => 'Membantu pemantauan log keamanan, pengujian kerentanan aplikasi web, dan penyusunan laporan insiden.',
+                'apply_url' => 'https://karier.contoh-nusantara.id/magang-siber',
+                'deadline' => '2027-03-01',
+            ],
         ];
 
         foreach ($vacancies as $vacancy) {

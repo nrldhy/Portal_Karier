@@ -8,3 +8,10 @@ Tahap 1: buat Beranda publik saja.
 - Data di beranda diambil dari database.
 - Jangan buat halaman lain atau admin dulu.
 Setelah selesai, jelaskan berkas yang dibuat dan perintah yang harus saya jalankan.
+
+Tahap 2: buat halaman Daftar Lowongan dan Detail Lowongan sesuai design/screens nomor 02 dan 03 (desktop dan mobile), memakai layout dan komponen yang sudah ada.
+- Pencarian posisi/perusahaan (tidak membedakan huruf besar-kecil, jalan di MySQL dan PostgreSQL), filter jenis kerja, dan pagination harus berfungsi, termasuk dari form di beranda.
+- Status "Dibuka"/"Ditutup" dihitung dari deadline.
+- Simpan semua gambar di folder public. Ganti foto yang memuat logo atau merek nyata dengan foto tanpa logo atau placeholder.
+- Jangan buat direktori alumni atau admin dulu.
+Setelah selesai, jelaskan berkas yang dibuat dan cara mengujinya.

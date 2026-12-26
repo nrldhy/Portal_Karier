@@ -15,7 +15,7 @@
         <div class="md:col-span-3 flex flex-col gap-gutter-xs">
             <h3 class="text-label-lg text-accent mb-1">Tautan Cepat</h3>
             <a href="{{ route('home') }}" class="text-body-md text-light-primary-container hover:text-accent">Beranda</a>
-            <a href="#lowongan" class="text-body-md text-light-primary-container hover:text-accent">Daftar Lowongan</a>
+            <a href="{{ route('jobs.index') }}" class="text-body-md text-light-primary-container hover:text-accent">Daftar Lowongan</a>
             <a href="#alumni" class="text-body-md text-light-primary-container hover:text-accent">Direktori Alumni</a>
             <a href="#admin" class="text-body-md text-light-primary-container hover:text-accent">Login Admin</a>
         </div>

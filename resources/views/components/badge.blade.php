@@ -7,6 +7,7 @@
         'success' => 'bg-success-container text-on-success-container',
         'warning' => 'bg-warning-container text-on-warning-container',
         'accent' => 'bg-accent-container text-on-accent-container',
+        'neutral' => 'bg-light-surface-container-high text-light-on-surface-variant',
         default => 'bg-light-primary-container text-light-on-primary-container',
     };
 @endphp

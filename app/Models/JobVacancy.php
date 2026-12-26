@@ -36,4 +36,45 @@ class JobVacancy extends Model
                 ->orWhereDate('deadline', '>=', now()->toDateString());
         });
     }
+
+    public function scopeSearch(Builder $query, ?string $term): Builder
+    {
+        $term = trim((string) $term);
+
+        if ($term === '') {
+            return $query;
+        }
+
+        $like = '%'.mb_strtolower($term, 'UTF-8').'%';
+
+        return $query->where(function (Builder $q) use ($like) {
+            $q->whereRaw('LOWER(title) LIKE ?', [$like])
+                ->orWhereRaw('LOWER(company) LIKE ?', [$like])
+                ->orWhereRaw('LOWER(location) LIKE ?', [$like]);
+        });
+    }
+
+    public function isOpen(): bool
+    {
+        if ($this->deadline === null) {
+            return true;
+        }
+
+        return $this->deadline->greaterThanOrEqualTo(now()->startOfDay());
+    }
+
+    public function statusLabel(): string
+    {
+        return $this->isOpen() ? 'Dibuka' : 'Ditutup';
+    }
+
+    public function typeBadgeVariant(): string
+    {
+        return match ($this->type) {
+            'Magang' => 'accent',
+            'Paruh Waktu' => 'success',
+            'Kontrak' => 'warning',
+            default => 'primary',
+        };
+    }
 }

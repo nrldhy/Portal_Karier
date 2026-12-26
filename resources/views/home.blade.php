@@ -27,7 +27,7 @@
 
                 <!-- Hero Search Form -->
                 <form
-                    action="#lowongan"
+                    action="{{ route('jobs.index') }}"
                     method="get"
                     class="bg-light-surface text-light-on-surface rounded-md p-gutter-md shadow-sm border border-light-outline-variant grid grid-cols-1 md:grid-cols-12 gap-gutter-sm items-center"
                 >
