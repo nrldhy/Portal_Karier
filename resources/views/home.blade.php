@@ -244,7 +244,7 @@
                     <h2 class="font-headline text-headline-md text-light-primary mb-gutter-xs">Program Studi Unggulan</h2>
                     <p class="text-body-md text-light-on-surface-variant">Profil keterserapan lulusan berdasarkan data tracer study terbaru.</p>
                 </div>
-                <a href="#alumni" class="inline-flex items-center gap-gutter-xs text-label-lg text-light-primary hover:underline self-start md:self-auto pt-1 md:pt-0">
+                <a href="{{ route('alumni.index') }}" class="inline-flex items-center gap-gutter-xs text-label-lg text-light-primary hover:underline self-start md:self-auto pt-1 md:pt-0">
                     <span>Lihat Direktori Alumni</span>
                     <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
                 </a>

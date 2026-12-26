@@ -15,3 +15,11 @@ Tahap 2: buat halaman Daftar Lowongan dan Detail Lowongan sesuai design/screens 
 - Simpan semua gambar di folder public. Ganti foto yang memuat logo atau merek nyata dengan foto tanpa logo atau placeholder.
 - Jangan buat direktori alumni atau admin dulu.
 Setelah selesai, jelaskan berkas yang dibuat dan cara mengujinya.
+
+Tahap 3: buat halaman Direktori Alumni sesuai design/screens nomor 04 (desktop dan mobile), memakai layout dan komponen yang sudah ada.
+- Pencarian nama (tidak membedakan huruf besar-kecil, jalan di MySQL dan PostgreSQL), filter program studi dan tahun lulus, serta pagination harus berfungsi.
+- Hanya alumni dengan is_public = true yang tampil. Jangan tampilkan telepon atau alamat.
+- Data alumni fiktif, gambar disimpan di folder public.
+- Buat tes bahwa alumni yang tidak publik tidak muncul.
+- Jangan buat admin dulu.
+Setelah selesai, jelaskan berkas yang dibuat dan cara mengujinya.

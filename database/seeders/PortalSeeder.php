@@ -166,6 +166,7 @@ class PortalSeeder extends Seeder
                 'graduation_year' => 2023,
                 'occupation' => 'Software Engineer',
                 'company' => 'PT Karya Teknologi Mandiri',
+                'photo' => 'images/alumni/alumni-2.jpg',
                 'is_public' => true,
             ],
             [
@@ -174,6 +175,7 @@ class PortalSeeder extends Seeder
                 'graduation_year' => 2022,
                 'occupation' => 'Product Manager',
                 'company' => 'PT Nusantara Digital Finance',
+                'photo' => 'images/alumni/alumni-1.jpg',
                 'is_public' => true,
             ],
             [
@@ -182,6 +184,7 @@ class PortalSeeder extends Seeder
                 'graduation_year' => 2021,
                 'occupation' => 'Senior Auditor',
                 'company' => 'KAP Pratama & Rekan',
+                'photo' => null,
                 'is_public' => true,
             ],
             [
@@ -190,6 +193,7 @@ class PortalSeeder extends Seeder
                 'graduation_year' => 2024,
                 'occupation' => 'Supply Chain Analyst',
                 'company' => 'PT Logistik Sejahtera Tbk',
+                'photo' => 'images/alumni/alumni-3.jpg',
                 'is_public' => true,
             ],
             [
@@ -198,6 +202,7 @@ class PortalSeeder extends Seeder
                 'graduation_year' => 2023,
                 'occupation' => 'Brand & UI Designer',
                 'company' => 'Studio Kreasi Nusantara',
+                'photo' => null,
                 'is_public' => true,
             ],
             [
@@ -206,6 +211,34 @@ class PortalSeeder extends Seeder
                 'graduation_year' => 2022,
                 'occupation' => 'ERP Consultant',
                 'company' => 'PT Solusi Bisnis Terpadu',
+                'photo' => null,
+                'is_public' => true,
+            ],
+            [
+                'name' => 'Dimas Arya Wijaya',
+                'study_program_id' => $programModels['Manajemen Bisnis']->id,
+                'graduation_year' => 2024,
+                'occupation' => 'Assistant Brand Manager',
+                'company' => 'PT Cipta Pangan Nusantara',
+                'photo' => null,
+                'is_public' => true,
+            ],
+            [
+                'name' => 'Reza Maulana Hakim',
+                'study_program_id' => $programModels['Teknik Industri']->id,
+                'graduation_year' => 2023,
+                'occupation' => 'Quality Control Engineer',
+                'company' => 'PT Manufaktur Presisi Nusantara',
+                'photo' => null,
+                'is_public' => true,
+            ],
+            [
+                'name' => 'Sinta Dewi Anggraini',
+                'study_program_id' => $programModels['Teknik Informatika']->id,
+                'graduation_year' => 2025,
+                'occupation' => 'Junior Data Engineer',
+                'company' => 'PT Siber Aman Indonesia',
+                'photo' => null,
                 'is_public' => true,
             ],
             [
@@ -214,6 +247,7 @@ class PortalSeeder extends Seeder
                 'graduation_year' => 2024,
                 'occupation' => 'Data Analyst',
                 'company' => 'PT Contoh Privat',
+                'photo' => null,
                 'is_public' => false,
             ],
         ];

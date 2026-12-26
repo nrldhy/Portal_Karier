@@ -22,7 +22,7 @@
             <a href="{{ route('jobs.index') }}" @if(request()->routeIs('jobs.*')) aria-current="page" @endif class="text-label-lg py-1 transition-colors duration-state-change {{ request()->routeIs('jobs.*') ? 'text-accent border-b-2 border-accent' : 'text-light-on-primary/90 hover:text-accent' }}">
                 Lowongan
             </a>
-            <a href="#alumni" class="text-label-lg text-light-on-primary/90 hover:text-accent transition-colors duration-state-change py-1">
+            <a href="{{ route('alumni.index') }}" @if(request()->routeIs('alumni.*')) aria-current="page" @endif class="text-label-lg py-1 transition-colors duration-state-change {{ request()->routeIs('alumni.*') ? 'text-accent border-b-2 border-accent' : 'text-light-on-primary/90 hover:text-accent' }}">
                 Direktori Alumni
             </a>
         </nav>
@@ -65,7 +65,7 @@
             <a href="{{ route('jobs.index') }}" @click="open = false" @if(request()->routeIs('jobs.*')) aria-current="page" @endif class="px-3 py-2 rounded-DEFAULT text-label-lg {{ request()->routeIs('jobs.*') ? 'bg-light-on-primary/10 text-accent' : 'text-light-on-primary hover:bg-light-on-primary/10' }}">
                 Lowongan
             </a>
-            <a href="#alumni" @click="open = false" class="px-3 py-2 rounded-DEFAULT text-light-on-primary hover:bg-light-on-primary/10 text-label-lg">
+            <a href="{{ route('alumni.index') }}" @click="open = false" @if(request()->routeIs('alumni.*')) aria-current="page" @endif class="px-3 py-2 rounded-DEFAULT text-label-lg {{ request()->routeIs('alumni.*') ? 'bg-light-on-primary/10 text-accent' : 'text-light-on-primary hover:bg-light-on-primary/10' }}">
                 Direktori Alumni
             </a>
             <a href="#admin" @click="open = false" class="mt-2 inline-flex items-center justify-center gap-gutter-xs px-4 py-2.5 rounded-DEFAULT bg-accent text-on-accent text-label-lg">

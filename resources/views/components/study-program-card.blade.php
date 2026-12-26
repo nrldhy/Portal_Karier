@@ -3,7 +3,7 @@
 ])
 
 <a
-    href="#alumni"
+    href="{{ route('alumni.index', ['prodi' => $program->id]) }}"
     class="h-full flex flex-col justify-between bg-light-surface rounded-md border border-light-outline-variant p-gutter-md md:p-gutter-lg gap-gutter-xs md:gap-gutter-sm hover:border-light-primary transition-colors duration-state-change"
 >
     <header class="flex flex-col gap-gutter-xs">
