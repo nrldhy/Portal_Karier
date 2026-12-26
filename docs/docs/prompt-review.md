@@ -1,1 +1,0 @@
-Baca AGENTS.md dan docs/PRD.md. Periksa proyek ini terhadap PRD, terutama keamanan admin, validasi input, dan tampilan 360 px. Jangan ubah kode dan jangan baca file .env. Laporkan temuan dalam bahasa Indonesia, urut dari yang paling penting, maksimal 10 poin.
