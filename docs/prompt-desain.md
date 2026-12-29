@@ -11,10 +11,7 @@ Buat halaman:
 5. Login admin
 6. Dashboard admin dengan sidebar, tabel data, dan form tambah/ubah
 
-Gunakan data fiktif.
-
-## Catatan revisi (isi setelah melihat hasil, minimal 2)
-| No | Masalah yang terlihat | Prompt revisi | Hasil |
-|---|---|---|---|
-| 1 | | | |
-| 2 | | | |
+## Catatan revisi
+ 1  Belum ada tampilan mobile 360 px | Buat varian mobile lebar 360 px untuk Beranda, Daftar Lowongan, Detail Lowongan, dan Direktori Alumni. Navbar menjadi menu hamburger, kartu satu kolom, filter disusun vertikal, tanpa scroll horizontal. | Empat halaman mobile dibuat.
+ 
+ 2  Belum ada status lowongan, foto hero memuat logo/tulisan, form admin belum lengkap | Pada kartu dan detail lowongan, tambahkan status "Dibuka" atau "Ditutup" berdasarkan batas lamaran. Ganti foto hero dengan suasana kampus tanpa logo, papan nama, atau tulisan. Di Dashboard Admin, lengkapi form tambah/ubah untuk lowongan dan alumni, termasuk pilihan "Tampilkan di direktori publik". | Status, foto hero, dan form diperbarui |
